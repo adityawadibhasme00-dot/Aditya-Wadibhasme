@@ -1,27 +1,68 @@
-# 💫 About Me:
-Hello everyone, my name is Aditya Rajkumar Wadibhasme. I am currently pursuing a B.Tech in Computer Science Engineering from Pune Vidyarthi Griha College of Engineering and Technology, Pune. I am passionate about technology, web development, and AI. I enjoy building real-world projects, participating in hackathons, and learning new skills. I know Python, HTML, CSS, JavaScript, React, and Tailwind CSS. My strengths are that I am a quick learner, hardworking, and enjoy solving problems. My goal is to become a successful entrepreneur and build technology products that create real impact. Thank you.
+# Aditya Rajkumar Wadibhasme
 
+Hello everyone, my name is **Aditya Rajkumar Wadibhasme**. I am pursuing a
+**B.Tech in Computer Science Engineering** at Pune Vidyarthi Griha College of
+Engineering and Technology, Pune.
 
-## 🌐 Socials:
-[![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/Aditya Wadibhasme) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Aditya Wadibhasme) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:adityawadibhasme00@gmail.com) 
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Aditya Wadibhasme&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Aditya Wadibhasme&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Aditya Wadibhasme&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Aditya Wadibhasme&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Aditya Wadibhasme&limit=5&theme=dark&combine_all_yearly_contributions=true)
+I build real-world products with web development and AI — participating in
+hackathons, shipping full-stack dashboards, and turning ideas into working
+software. My strengths are quick learning, consistent hard work and
+problem-solving. My goal is to become a successful entrepreneur and build
+technology products that create real impact.
 
 ---
-[![](https://komarev.com/ghpvc/?username=Aditya Wadibhasme&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) --># Aditya-Wadibhasme
+## Featured projects
+
+| Project | What it does |
+|---|---|
+| [vedalex](https://github.com/adityawadibhasme00-dot/vedalex) | IP-SAKTI Sahayak — multilingual, RAG-based Ayurveda IP & regulatory decision engine (Next.js + FastAPI + Qdrant), built for SIH |
+| [citymind-ai](https://github.com/adityawadibhasme00-dot/citymind-ai) | CityMind AI — smart-city operations platform: traffic, parking, waste, weather, environment and emergency monitoring with live graphs |
+| [fifa--arenalQ](https://github.com/adityawadibhasme00-dot/fifa--arenalQ) | ArenalQ — AI operating system for FIFA World Cup 2026 venues: crowd, transport, medical, security and fan operations |
+| [smarthire-ai](https://github.com/adityawadibhasme00-dot/smarthire-ai) | SmartHire AI — explainable candidate-ranking system for the Redrob Hackathon: semantic JD matching with skill-gap analysis |
+
+---
+
+## Tech stack
+
+![C](https://img.shields.io/badge/C-141210?style=flat-square&logo=c&logoColor=FF7038)
+![C++](https://img.shields.io/badge/C%2B%2B-141210?style=flat-square&logo=cplusplus&logoColor=FF7038)
+![Java](https://img.shields.io/badge/Java-141210?style=flat-square&logo=openjdk&logoColor=FF7038)
+![JavaScript](https://img.shields.io/badge/JavaScript-141210?style=flat-square&logo=javascript&logoColor=FF7038)
+![TypeScript](https://img.shields.io/badge/TypeScript-141210?style=flat-square&logo=typescript&logoColor=FF7038)
+![HTML5](https://img.shields.io/badge/HTML5-141210?style=flat-square&logo=html5&logoColor=FF7038)
+![Python](https://img.shields.io/badge/Python-141210?style=flat-square&logo=python&logoColor=FF7038)
+![React](https://img.shields.io/badge/React-141210?style=flat-square&logo=react&logoColor=FF7038)
+![Next.js](https://img.shields.io/badge/Next.js-141210?style=flat-square&logo=nextdotjs&logoColor=FF7038)
+![Node.js](https://img.shields.io/badge/Node.js-141210?style=flat-square&logo=nodedotjs&logoColor=FF7038)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-141210?style=flat-square&logo=tailwindcss&logoColor=FF7038)
+
+---
+
+## GitHub stats
+
+<p align="left">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=adityawadibhasme00-dot&show_icons=true&hide_border=true&include_all_commits=true&count_private=false&title_color=FF4D00&icon_color=FF4D00&text_color=F2EDE3&bg_color=141210&border_color=2E2A25" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityawadibhasme00-dot&layout=compact&hide_border=true&title_color=FF4D00&text_color=F2EDE3&bg_color=141210&border_color=2E2A25&cache_seconds=86400" alt="Top languages" />
+</p>
+
+<p align="left">
+  <img src="https://streak-stats.demolab.com/?user=adityawadibhasme00-dot&theme=dark&hide_border=true&background=141210&border=2E2A25&ring=FF4D00&fire=FF4D00&currStreakNum=F2EDE3&sideNums=F2EDE3&currStreakLabel=FF4D00&sideLabels=A79C8A&dates=A79C8A" alt="GitHub streak" />
+</p>
+
+<p align="left">
+  <img src="https://github-contributor-stats.vercel.app/api?username=adityawadibhasme00-dot&limit=5&theme=dark&combine_all_yearly_contributions=true&hide_border=true&title_color=FF4D00&text_color=F2EDE3&bg_color=141210&border_color=2E2A25" alt="Top contributed repos" />
+</p>
+
+---
+
+## Connect
+
+[![GitHub](https://img.shields.io/badge/GitHub-141210?style=flat-square&logo=github&logoColor=FF7038)](https://github.com/adityawadibhasme00-dot)
+[![Email](https://img.shields.io/badge/Email-141210?style=flat-square&logo=gmail&logoColor=FF7038)](mailto:adityawadibhasme00@gmail.com)
+
+![Profile views](https://komarev.com/ghpvc/?username=adityawadibhasme00-dot&style=flat-square&color=FF4D00)
+
+---
+
+*Currently learning by building — one shipped project at a time.*
