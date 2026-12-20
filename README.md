@@ -10,6 +10,10 @@ software. My strengths are quick learning, consistent hard work and
 problem-solving. My goal is to become a successful entrepreneur and build
 technology products that create real impact.
 
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2200&pause=600&color=FF4D00&width=560&lines=Building+full-stack+products;Shipping+AI+dashboards;Hackathon+builder+and+open+source" alt="Building full-stack products · Shipping AI dashboards · Hackathon builder and open source" />
+</p>
+
 ---
 
 ## Featured projects
